@@ -1,0 +1,60 @@
+{
+    // Отключение всех подсказок и автодополнений для подготовки к ЕГЭ
+    // На экзамене нет доступа к IDE с подсказками
+    
+    // Отключение IntelliSense и автодополнений
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.snippetSuggestions": "none",
+    
+    // Отключение подсказок при наведении
+    "editor.hover.enabled": false,
+    
+    // Отключение автодополнения Python
+    "[python]": {
+        "editor.quickSuggestions": {
+            "other": false,
+            "comments": false,
+            "strings": false
+        },
+        "editor.suggest.showSnippets": false,
+        "editor.suggest.showWords": false,
+        "editor.suggest.showKeywords": false,
+        "editor.suggest.showVariables": false,
+        "editor.suggest.showFunctions": false,
+        "editor.suggest.showClasses": false,
+        "editor.suggest.showModules": false
+    },
+    
+    // Отключение Pylance/Python подсказок
+    "python.languageServer": "None",
+    "python.analysis.autoImportCompletions": false,
+    "python.analysis.completeFunctionParens": false,
+    
+    // Отключение автоматических действий
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false,
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingQuotes": "never",
+    "editor.autoClosingOvertype": "never",
+    "editor.autoSurround": "never",
+    
+    // Отключение Copilot и AI подсказок
+    "github.copilot.enable": {
+        "*": false,
+        "python": false
+    },
+    
+    // Отключение линтера (можно оставить проверку ошибок после написания)
+    "python.linting.enabled": false
+}
+
+

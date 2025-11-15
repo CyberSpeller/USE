@@ -1,0 +1,9 @@
+table = '56 347  257 26 136 145 23'.split()
+graph = 'ab af bf bd dc ce cg eg gf'.split()
+
+from itertools import permutations
+print('1 2 3 4 5 6 7')
+for p in permutations('abcdefg'):
+    if all(str(p.index(n2) + 1) in table[p.index(n1)] for n1, n2 in graph):
+        print(*p)
+        break
